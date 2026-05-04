@@ -1,0 +1,19 @@
+# ===========================================
+# Whitelist-based .gitignore
+# Only allow: .cpp, .exe, .md files
+# Everything else is ignored by default
+# ===========================================
+
+# Ignore everything first
+*
+
+# But don't ignore directories (so git can traverse into them)
+!*/
+
+# Allow only these file types
+!*.cpp
+!*.exe
+!*.md
+
+# Allow the .gitignore file itself
+!.gitignore
